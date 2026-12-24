@@ -1,12 +1,14 @@
 # 做题区
 
-更适合中国宝宝的 UI 设计 Skill —— zuotiqu「做题曲」来啦
+<p align="center"><img src="docs/hero.jpg" alt="就算是为了 Agent 好吗，对 UI 使用「做题区」吧" width="720" /></p>
+
+**更适合中国宝宝的 UI 设计 Skill —— zuotiqu「做题区」来啦**
 
 众所周知，中国人热爱且擅长做题，这个 skill 会强迫 agent 帮你生成多套 UI 配色/布局/视觉方案，你只需要从中做出选择。
 
 有什么比做题更让中国人又爱又恨呢？即使有了 AI 我们依然离不开做题，是的，做题我们爱你！
 
-就算是为了 Agent 好吗，对 UI 使用「做题曲」吧！
+就算是为了 Agent 好吗，对 UI 使用「做题区」skill 吧！
 
 ![两种排法并排比较](docs/compare.png)
 
