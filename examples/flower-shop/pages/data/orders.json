@@ -1,0 +1,10 @@
+[
+ {"id":1,"name":"白雏菊和尤加利","to":"青石路小学 林老师","time":"09:30","note":"谢谢您教会我画画。","price":128,"rider":"阿宽","state":"sent","kind":"daisy","color":"#7fae8f","stems":[["白雏菊",12],["尤加利",4]]},
+ {"id":2,"name":"十一朵红玫瑰","to":"梧桐里 3 号 周先生自取","time":"10:00","note":"十年了，还是你。","price":268,"rider":"自取","state":"ready","kind":"rose","color":"#c4384f","stems":[["红玫瑰",11],["尤加利",3]]},
+ {"id":3,"name":"粉芍药大束","to":"湖边咖啡馆 小满","time":"10:40","note":"开业大吉，客人天天坐满。","price":398,"rider":"阿宽","state":"todo","kind":"peony","color":"#e08aa6","stems":[["粉芍药",8],["洋桔梗",6],["尤加利",5]]},
+ {"id":4,"name":"向日葵小束","to":"市立医院 住院楼 5 层","time":"11:20","note":"快点好起来，等你去爬山。","price":168,"rider":"小棠","state":"todo","kind":"sun","color":"#d99a1c","stems":[["向日葵",5],["白雏菊",6]]},
+ {"id":5,"name":"蓝绣球和白郁金香","to":"江畔花园 12 幢 沈女士","time":"14:00","note":"","price":328,"rider":"小棠","state":"todo","kind":"hydra","color":"#6f8fd0","stems":[["蓝绣球",3],["白郁金香",7]]},
+ {"id":6,"name":"橙色郁金香","to":"北街书店 店长收","time":"15:30","note":"新书签售顺利！","price":218,"rider":"阿宽","state":"todo","kind":"tulip","color":"#dd7238","stems":[["橙郁金香",10],["尤加利",2]]},
+ {"id":7,"name":"紫洋桔梗桌花","to":"半亩小馆 晚宴 6 桌","time":"17:00","note":"每桌一小瓶，瓶口别高过碗。","price":540,"rider":"阿宽","state":"todo","kind":"rose","color":"#8d6cc0","stems":[["洋桔梗",24],["尤加利",6]]},
+ {"id":8,"name":"奶白玫瑰手捧花","to":"桂花巷礼堂 新娘化妆间","time":"18:20","note":"新婚快乐，白头到老。","price":468,"rider":"小棠","state":"todo","kind":"peony","color":"#a9a284","stems":[["白玫瑰",15],["白雏菊",8]]}
+]
